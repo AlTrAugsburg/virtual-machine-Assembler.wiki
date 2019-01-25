@@ -1,0 +1,4 @@
+# What is VMA?
+
+VMA simulates a simple register machine. You can write code, save it, open it, run it, pause it and even stop it. The register can be reseted and the log can be cleared and seaved as Text file. There are two machines until now, both have 16 8-bit registers, one supports only numbers from 0 to 255 the other numbers from -128 to 127. R0 represents the accumulator. There are also two extra register, the status register(SR) and the command counter(BZ). The SR stores information about the last result and the BZ stores the number of the execution, which will come next.  
+If you want to get more information about the functions, [click here]().
