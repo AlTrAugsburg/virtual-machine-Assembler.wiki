@@ -1,6 +1,6 @@
-# Welcome to the Virtual Machine Asssembler(VMA) wiki ![](http://ladon.xyz/vma/assets/logon.png =250x250)
+# Welcome to the Virtual Machine Asssembler(VMA) wiki ![](http://ladon.xyz/vma/assets/logone.png)
   
-What do you need?
+How can I help you?
 * [What is VMA?]()
 * [What can I do in VMA?]()
 * [What do the settings do?]()
